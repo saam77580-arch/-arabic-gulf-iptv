@@ -1,142 +1,123 @@
 #EXTM3U
-
-# MBC
-#EXTINF:-1 group-title="MBC",MBC 1
+#EXTINF:-1 tvg-id="custom001" tvg-name="MBC 1" group-title="MBC",MBC 1
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
-#EXTINF:-1 group-title="MBC",MBC 4
+#EXTINF:-1 tvg-id="custom002" tvg-name="MBC 4" group-title="MBC",MBC 4
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
-#EXTINF:-1 group-title="MBC",MBC 5
+#EXTINF:-1 tvg-id="custom003" tvg-name="MBC 5" group-title="MBC",MBC 5
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
-#EXTINF:-1 group-title="MBC",MBC Bollywood [Geo-blocked]
+#EXTINF:-1 tvg-id="custom004" tvg-name="MBC Bollywood [Geo-blocked]" group-title="MBC",MBC Bollywood [Geo-blocked]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-#EXTINF:-1 group-title="MBC",MBC Drama
+#EXTINF:-1 tvg-id="custom005" tvg-name="MBC Drama" group-title="MBC",MBC Drama
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
-#EXTINF:-1 group-title="MBC",MBC FM
+#EXTINF:-1 tvg-id="custom006" tvg-name="MBC FM" group-title="MBC",MBC FM
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
-#EXTINF:-1 group-title="MBC",MBC Mood / Wanasah
+#EXTINF:-1 tvg-id="custom007" tvg-name="MBC Mood / Wanasah" group-title="MBC",MBC Mood / Wanasah
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
-#EXTINF:-1 group-title="MBC",MBC Masr Drama
+#EXTINF:-1 tvg-id="custom008" tvg-name="MBC Masr Drama" group-title="MBC",MBC Masr Drama
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
-#EXTINF:-1 group-title="MBC",MBC+ Drama
+#EXTINF:-1 tvg-id="custom009" tvg-name="MBC+ Drama" group-title="MBC",MBC+ Drama
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
-
-# Saudi & Gulf
-#EXTINF:-1 group-title="Saudi & Gulf",Al Saudiya
+#EXTINF:-1 tvg-id="custom010" tvg-name="Al Saudiya" group-title="Saudi & Gulf",Al Saudiya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
-#EXTINF:-1 group-title="Saudi & Gulf",SBC
+#EXTINF:-1 tvg-id="custom011" tvg-name="SBC" group-title="Saudi & Gulf",SBC
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
-#EXTINF:-1 group-title="Saudi & Gulf",Al Ekhbariya
+#EXTINF:-1 tvg-id="custom012" tvg-name="Al Ekhbariya" group-title="Saudi & Gulf",Al Ekhbariya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
-#EXTINF:-1 group-title="Saudi & Gulf",Saudi TV Alaan
+#EXTINF:-1 tvg-id="custom013" tvg-name="Saudi TV Alaan" group-title="Saudi & Gulf",Saudi TV Alaan
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
-#EXTINF:-1 group-title="Saudi & Gulf",Al Hadath
+#EXTINF:-1 tvg-id="custom014" tvg-name="Al Hadath" group-title="Saudi & Gulf",Al Hadath
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
-#EXTINF:-1 group-title="Saudi & Gulf",Al Arabiya
+#EXTINF:-1 tvg-id="custom015" tvg-name="Al Arabiya" group-title="Saudi & Gulf",Al Arabiya
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
-#EXTINF:-1 group-title="Saudi & Gulf",Asharq News
+#EXTINF:-1 tvg-id="custom016" tvg-name="Asharq News" group-title="Saudi & Gulf",Asharq News
 https://live-news.asharq.com/asharq.m3u8
-#EXTINF:-1 group-title="Saudi & Gulf",Sharjah TV
+#EXTINF:-1 tvg-id="custom017" tvg-name="Sharjah TV" group-title="Saudi & Gulf",Sharjah TV
 https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Saudi & Gulf",Dubai TV International
+#EXTINF:-1 tvg-id="custom018" tvg-name="Dubai TV International" group-title="Saudi & Gulf",Dubai TV International
 http://185.9.2.18/chid_139/index.m3u8
-#EXTINF:-1 group-title="Saudi & Gulf",Al Quran Al Kareem
+#EXTINF:-1 tvg-id="custom019" tvg-name="Al Quran Al Kareem" group-title="Saudi & Gulf",Al Quran Al Kareem
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
-#EXTINF:-1 group-title="Saudi & Gulf",Al Sunnah Al Nabawiyah
+#EXTINF:-1 tvg-id="custom020" tvg-name="Al Sunnah Al Nabawiyah" group-title="Saudi & Gulf",Al Sunnah Al Nabawiyah
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
-
-# Music
-#EXTINF:-1 group-title="Music",Wanasah
+#EXTINF:-1 tvg-id="custom021" tvg-name="Wanasah" group-title="Music",Wanasah
 https://wanasah-prod-dub-enc.edgenextcdn.net/out/v1/c84ef3128e564b74a6a796e8b6287de6/index.m3u8
-#EXTINF:-1 group-title="Music",Rotana Music [Geo-blocked]
+#EXTINF:-1 tvg-id="custom022" tvg-name="Rotana Music [Geo-blocked]" group-title="Music",Rotana Music [Geo-blocked]
 https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8
-#EXTINF:-1 group-title="Music",Rotana Khalijia [Geo-blocked]
+#EXTINF:-1 tvg-id="custom023" tvg-name="Rotana Khalijia [Geo-blocked]" group-title="Music",Rotana Khalijia [Geo-blocked]
 https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8
-#EXTINF:-1 group-title="Music",Tarab
+#EXTINF:-1 tvg-id="custom024" tvg-name="Tarab" group-title="Music",Tarab
 https://shd-amg-fast-btpls.shahid.net/tx002/playlist.m3u8
-#EXTINF:-1 group-title="Music",Fairuz
+#EXTINF:-1 tvg-id="custom025" tvg-name="Fairuz" group-title="Music",Fairuz
 https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
-#EXTINF:-1 group-title="Music",Mohammed Abdo
+#EXTINF:-1 tvg-id="custom026" tvg-name="Mohammed Abdo" group-title="Music",Mohammed Abdo
 https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
-#EXTINF:-1 group-title="Music",Majid Al Mohandis
+#EXTINF:-1 tvg-id="custom027" tvg-name="Majid Al Mohandis" group-title="Music",Majid Al Mohandis
 https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
-#EXTINF:-1 group-title="Music",Rabeh Saqer
+#EXTINF:-1 tvg-id="custom028" tvg-name="Rabeh Saqer" group-title="Music",Rabeh Saqer
 https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8
-#EXTINF:-1 group-title="Music",Rashid Al Majed
+#EXTINF:-1 tvg-id="custom029" tvg-name="Rashid Al Majed" group-title="Music",Rashid Al Majed
 https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8
-
-# Kids
-#EXTINF:-1 group-title="Kids",Spacetoon Arabic
+#EXTINF:-1 tvg-id="custom030" tvg-name="Spacetoon Arabic" group-title="Kids",Spacetoon Arabic
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
-#EXTINF:-1 group-title="Kids",Atfal & Mawaheb TV
+#EXTINF:-1 tvg-id="custom031" tvg-name="Atfal & Mawaheb TV" group-title="Kids",Atfal & Mawaheb TV
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
-
-# Movies & Series
-#EXTINF:-1 group-title="Movies & Series",Bab Al Hara
+#EXTINF:-1 tvg-id="custom032" tvg-name="Bab Al Hara" group-title="Movies & Series",Bab Al Hara
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
-#EXTINF:-1 group-title="Movies & Series",Maraya
+#EXTINF:-1 tvg-id="custom033" tvg-name="Maraya" group-title="Movies & Series",Maraya
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
-#EXTINF:-1 group-title="Movies & Series",Rotana Cinema KSA [Geo-blocked]
+#EXTINF:-1 tvg-id="custom034" tvg-name="Rotana Cinema KSA [Geo-blocked]" group-title="Movies & Series",Rotana Cinema KSA [Geo-blocked]
 https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
-
-# News
-#EXTINF:-1 group-title="News",Sky News Arabia
+#EXTINF:-1 tvg-id="custom035" tvg-name="Sky News Arabia" group-title="News",Sky News Arabia
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
-#EXTINF:-1 group-title="News",Al Arabiya English
+#EXTINF:-1 tvg-id="custom036" tvg-name="Al Arabiya English" group-title="News",Al Arabiya English
 https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="MBC1Egypt.eg@HD" group-title="MBC",MBC 1 Egypt
+#EXTINF:-1 tvg-id="custom037" tvg-name="MBC 1 Egypt" group-title="MBC",MBC 1 Egypt
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
-#EXTINF:-1 tvg-id="MBCMasr.eg@SD" group-title="MBC",MBC Masr
+#EXTINF:-1 tvg-id="custom038" tvg-name="MBC Masr" group-title="MBC",MBC Masr
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
-#EXTINF:-1 tvg-id="MBCMasr2.eg@SD" group-title="MBC",MBC Masr 2
+#EXTINF:-1 tvg-id="custom039" tvg-name="MBC Masr 2" group-title="MBC",MBC Masr 2
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
-#EXTINF:-1 tvg-id="MBCIraq.iq@SD" group-title="MBC",MBC Iraq
+#EXTINF:-1 tvg-id="custom040" tvg-name="MBC Iraq" group-title="MBC",MBC Iraq
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
-#EXTINF:-1 tvg-id="MBCPersia.ae@SD" group-title="MBC",MBC Persia
+#EXTINF:-1 tvg-id="custom041" tvg-name="MBC Persia" group-title="MBC",MBC Persia
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
-
-#EXTINF:-1 tvg-id="AbdulmajeedAbdullah.sa@SD" group-title="Music",Abdulmajeed Abdullah
+#EXTINF:-1 tvg-id="custom042" tvg-name="Abdulmajeed Abdullah" group-title="Music",Abdulmajeed Abdullah
 https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
-#EXTINF:-1 tvg-id="ThikrayatTV.sa@SD" group-title="Music",Thikrayat TV - ذكريات
+#EXTINF:-1 tvg-id="custom043" tvg-name="Thikrayat TV - ذكريات" group-title="Music",Thikrayat TV - ذكريات
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
-#EXTINF:-1 tvg-id="Mazzika.eg@SD" group-title="Music",Mazzika - مزيكا
+#EXTINF:-1 tvg-id="custom044" tvg-name="Mazzika - مزيكا" group-title="Music",Mazzika - مزيكا
 http://149.100.11.235:8080/Mazzika/index.m3u8
-#EXTINF:-1 tvg-id="NogoumFMTV.eg@SD" group-title="Music",Nogoum FM TV
+#EXTINF:-1 tvg-id="custom045" tvg-name="Nogoum FM TV" group-title="Music",Nogoum FM TV
 https://nogoumtv.nrpstream.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="ChadaTV.ma@SD" group-title="Music",Chada TV
+#EXTINF:-1 tvg-id="custom046" tvg-name="Chada TV" group-title="Music",Chada TV
 https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
-#EXTINF:-1 tvg-id="JordanSongs.jo@SD" group-title="Music",Jordan Songs
+#EXTINF:-1 tvg-id="custom047" tvg-name="Jordan Songs" group-title="Music",Jordan Songs
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Majid.ae@SD" group-title="Kids",Majid - ماجد
+#EXTINF:-1 tvg-id="custom048" tvg-name="Majid - ماجد" group-title="Kids",Majid - ماجد
 https://admdn4.cdn.mangomolo.com/majid/smil:majid.stream.smil/playlist.m3u8?adtv
-#EXTINF:-1 tvg-id="KoogiTV.eg@SD" group-title="Kids",Koogi TV
+#EXTINF:-1 tvg-id="custom049" tvg-name="Koogi TV" group-title="Kids",Koogi TV
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SpacetoonArabic.ae@SD" group-title="Kids",Spacetoon Arabic
+#EXTINF:-1 tvg-id="custom050" tvg-name="Spacetoon Arabic" group-title="Kids",Spacetoon Arabic
 https://streams.spacetoon.com/live/stchannel/smil:livesmil.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Aflam.sa@SD" group-title="Movies & Series",Aflam
+#EXTINF:-1 tvg-id="custom051" tvg-name="Aflam" group-title="Movies & Series",Aflam
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
-#EXTINF:-1 tvg-id="MoviesThriller.sa@SD" group-title="Movies & Series",Movies Thriller
+#EXTINF:-1 tvg-id="custom052" tvg-name="Movies Thriller" group-title="Movies & Series",Movies Thriller
 https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
-#EXTINF:-1 tvg-id="BigTimePlus.sa@SD" group-title="Movies & Series",Big Time Plus
+#EXTINF:-1 tvg-id="custom053" tvg-name="Big Time Plus" group-title="Movies & Series",Big Time Plus
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
-#EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg@SD" group-title="Movies & Series",Rotana Cinema Egypt [Geo-blocked]
-#EXTVLCOPT:http-referrer=https://rotana.net/
-https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
-#EXTINF:-1 tvg-id="MixHollywood.eg@SD" group-title="Movies & Series",Mix Hollywood
+#EXTINF:-1 tvg-id="custom054" tvg-name="Mix Hollywood" group-title="Movies & Series",Mix Hollywood
 https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
-#EXTINF:-1 tvg-id="AsharqDiscovery.sa@SD" group-title="Movies & Series",Asharq Discovery
+#EXTINF:-1 tvg-id="custom055" tvg-name="Asharq Discovery" group-title="Movies & Series",Asharq Discovery
 https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="AsharqDocumentary.sa@SD" group-title="Movies & Series",Asharq Documentary
+#EXTINF:-1 tvg-id="custom056" tvg-name="Asharq Documentary" group-title="Movies & Series",Asharq Documentary
 https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
-
-#EXTINF:-1 tvg-id="AlwesamTV.sa@SD" group-title="Saudi & Gulf",Alwesam TV
+#EXTINF:-1 tvg-id="custom057" tvg-name="Alwesam TV" group-title="Saudi & Gulf",Alwesam TV
 https://stream.addresses-sat.com/Alwesam/index.m3u8
-#EXTINF:-1 tvg-id="IqraaArabic.sa@SD" group-title="Saudi & Gulf",Iqraa Arabic
+#EXTINF:-1 tvg-id="custom058" tvg-name="Iqraa Arabic" group-title="Saudi & Gulf",Iqraa Arabic
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
-#EXTINF:-1 tvg-id="IqraaQuran.sa@SD" group-title="Saudi & Gulf",Iqraa Quran
+#EXTINF:-1 tvg-id="custom059" tvg-name="Iqraa Quran" group-title="Saudi & Gulf",Iqraa Quran
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
-#EXTINF:-1 tvg-id="SaudiaRadio.sa@SD" group-title="Saudi & Gulf",Saudia Radio
+#EXTINF:-1 tvg-id="custom060" tvg-name="Saudia Radio" group-title="Saudi & Gulf",Saudia Radio
 https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
-#EXTINF:-1 tvg-id="AlkhuzamaRadio.sa@SD" group-title="Saudi & Gulf",Alkhuzama Radio
+#EXTINF:-1 tvg-id="custom061" tvg-name="Alkhuzama Radio" group-title="Saudi & Gulf",Alkhuzama Radio
 https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8
